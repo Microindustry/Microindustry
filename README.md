@@ -1,29 +1,19 @@
-## Matteo Benenati - Microindustry
+## Microindustry
 
-**Artigiano industriale + system builder.**
-15 anni di officina. Titanio, robot, presse, CNC da zero. Il codice è la mia seconda officina.
+**Un'officina di casa, un'intelligenza artificiale, tanti progetti.**
 
----
-
-## Chi sono
-
-Non vengo dal software. Vengo dall'officina.
-
-Ho saldato scarichi in titanio per le moto del MotoGP da **SC Project**. Ho programmato robot **ESSEGI** per linee di packaging industriale. Ho operato presse **DATWYLER** e fatto QC su impianti di refrigerazione **LU.VE**. Ho costruito macchine con le mani per 15 anni prima di scrivere la prima riga di codice seria.
-
-Quando ho iniziato a costruire la mia fresatrice CNC da zero ho capito che avevo bisogno di un sistema per non perdere il filo. Così uso l'intelligenza artificiale: per tenere in ordine progetti, misure e decisioni, mentre le mani restano in officina.
-
-Nessuna laurea. Solo proof-of-work reali.
+Microindustry è il mio laboratorio personale. Vengo dall'officina, non dal software: qui progetto e costruisco nel tempo libero, e uso l'AI per tenere in ordine idee, misure e decisioni.
 
 ---
 
-## Cosa sto costruendo
+## Progetti
 
-- **Fresatrice CNC** autocostruita: telaio in acciaio saldato TIG, 3 assi, in costruzione. I numeri della macchina li dirà la macchina, quando potrà dimostrarli.
-- **MIMS**: sistema modulare di tubi e connettori per costruire supporti, telai e scaffali senza saldare.
-- **Saldatura TIG** su inox e titanio, pezzi su misura e sculture in metallo.
-- **Stampa 3D** funzionale per l'officina e per la casa.
+- **MIMS**: un sistema modulare di tubi e connettori stampati per costruire banchi, scaffali, quadri e supporti senza saldare. Si progetta in un laboratorio 3D dove i kit si compongono e si controllano prima di stamparli. È in fase di studio.
+- **QUADRI**: uno strumento per disegnare quadri elettrici con schema, vista 3D e cablaggio passo passo.
+- **Server di casa**: lavora da solo ogni notte. Archivia i documenti, controlla le scadenze, fa i backup e manda gli avvisi sul telefono.
+- **Fresatrice CNC** autocostruita, telaio in acciaio saldato TIG: in costruzione.
+- **Pressa a compressione per polimeri**: in costruzione.
 
-## Su GitHub
+I progetti sono privati: qui c'è solo il racconto.
 
-Qui trovi alcuni strumenti aperti nati lavorando con l'AI (RAG ibrido, agenti, ponte tra sessioni). Il mio sistema personale è privato.
+[LinkedIn](https://www.linkedin.com/in/matteo-benenati-937556153)
